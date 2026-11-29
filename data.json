@@ -1,0 +1,59 @@
+{
+  "cities": [
+    {"name":"Delhi","lat":28.6139,"lon":77.209},
+    {"name":"Mumbai","lat":19.076,"lon":72.8777},
+    {"name":"Kolkata","lat":22.5726,"lon":88.3639},
+    {"name":"Chennai","lat":13.0827,"lon":80.2707},
+    {"name":"Bengaluru","lat":12.9716,"lon":77.5946},
+    {"name":"Hyderabad","lat":17.385,"lon":78.4867},
+    {"name":"Jaipur","lat":26.9124,"lon":75.7873},
+    {"name":"Lucknow","lat":26.8467,"lon":80.9462}
+  ],
+  "categories": [
+    {"max":50,"name":"Good","color":"#16a34a","advice":"Air is clean. Enjoy outdoor activities."},
+    {"max":100,"name":"Satisfactory","color":"#65a30d","advice":"Fine for most people. Very sensitive people may feel mild discomfort."},
+    {"max":200,"name":"Moderate","color":"#ca8a04","advice":"Asthma, heart patients, children and elders should limit long outdoor exertion."},
+    {"max":300,"name":"Poor","color":"#ea580c","advice":"Avoid prolonged outdoor activity. Sensitive groups should stay indoors."},
+    {"max":400,"name":"Very Poor","color":"#dc2626","advice":"Avoid outdoor exercise. Keep windows closed. Wear an N95 mask outside."},
+    {"max":500,"name":"Severe","color":"#7f1d1d","advice":"Stay indoors. Avoid all outdoor exertion."}
+  ],
+  "breakpoints": {
+    "pm2_5": [30, 60, 90, 120, 250, 380],
+    "pm10": [50, 100, 250, 350, 430, 510]
+  },
+  "indexRanges": [[0,50],[51,100],[101,200],[201,300],[301,400],[401,500]],
+  "health": {
+    "asthma": {
+      "title": "Asthma Care",
+      "tips": [
+        "Poor air irritates the airways and can trigger coughing, wheezing and attacks.",
+        "PM2.5 (tiny particles) goes deep into the lungs; PM10 irritates the nose and throat.",
+        "Always carry your reliever inhaler.",
+        "Avoid outdoor exercise when AQI is Poor or worse.",
+        "Keep windows closed on high-pollution days and use a HEPA purifier if possible.",
+        "Seek medical help if you have severe breathlessness, trouble speaking, or the inhaler is not helping.",
+        "Follow the asthma action plan given by your doctor."
+      ]
+    },
+    "seniors": {
+      "title": "Senior Citizen Care",
+      "tips": [
+        "Older adults have weaker lungs and often have heart or lung disease, so they are more sensitive.",
+        "Pollution can worsen COPD and raise the risk of heart attack and stroke.",
+        "Walk when AQI is low; do indoor exercise on bad days.",
+        "Wear a well-fitted N95 mask outdoors on bad days.",
+        "Seek help for chest pain, fainting, sudden breathlessness or confusion."
+      ]
+    },
+    "general": {
+      "title": "General Public",
+      "tips": [
+        "Pollution can cause eye, throat and lung irritation, and long-term heart and lung disease.",
+        "Check AQI before going out and avoid busy roads.",
+        "Use public transport, carpool or cycle to reduce pollution.",
+        "Do not burn waste or leaves; avoid firecrackers.",
+        "Cloth masks do not stop fine particles; N95 masks do if worn tightly."
+      ]
+    }
+  }
+}
